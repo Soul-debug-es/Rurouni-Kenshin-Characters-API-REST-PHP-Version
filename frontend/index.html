@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personajes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2024/10/serie-mitico-rurouni-kenshin-guerrero-samurai-suspende-manera-indefinida-nuevo-aviso-4248601.jpg?tf=1200x" type="image/x-icon">
+</head>
+
+<body>
+    <h1>Lista de Personajes</h1>
+    <div id="personajes-container"></div>
+
+    <h2>Agregar Personaje</h2>
+    <form id="add-personaje-form">
+        <input type="text" id="nombre" placeholder="Nombre Completo" required />
+        <input type="number" id="edad" placeholder="Edad" required />
+        <input type="number" id="altura" placeholder="Altura (cm)" required />
+        <input type="number" id="peso" placeholder="Peso (kg)" required />
+        <button type="submit">Agregar</button>
+    </form>
+
+    <h2>Modificar Personaje</h2>
+    <form id="modify-personaje-form">
+        <input type="number" id="idMod" placeholder="Id" required />
+        <input type="text" id="nombreMod" placeholder="Nombre Completo" required />
+        <input type="number" id="edadMod" placeholder="Edad" required />
+        <input type="number" id="alturaMod" placeholder="Altura (cm)" required />
+        <input type="number" id="pesoMod" placeholder="Peso (kg)" required />
+        <button type="submit">Modificar</button>
+    </form>
+
+    <h2>Eliminar Personaje</h2>
+    <form id="delete-personaje-form">
+        <input type="number" id="idEliminar" placeholder="Id" required />
+        <button type="submit">Eliminar</button>
+    </form>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
